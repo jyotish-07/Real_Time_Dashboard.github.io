@@ -1,0 +1,28 @@
+# ─── Real-Time Security Dashboard — Python Dependencies ───────
+# Install: pip install -r requirements.txt
+
+# Kafka integration
+kafka-python==2.0.2
+
+# Data generation / fake data
+Faker==24.3.0
+
+# Data processing
+pandas==2.2.1
+numpy==1.26.4
+
+# Elasticsearch client (matches ES 8.x)
+elasticsearch==8.13.0
+
+# HTTP requests (for Slack/Teams webhooks in alert_engine)
+requests==2.31.0
+
+# Optional: enhanced console output
+rich==13.7.1
+
+# Optional: environment variable management
+python-dotenv==1.0.1
+
+# Development / testing
+pytest==8.1.1
+pytest-mock==3.14.0
